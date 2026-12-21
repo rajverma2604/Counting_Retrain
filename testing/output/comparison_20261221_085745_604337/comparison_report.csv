@@ -1,0 +1,5 @@
+image,original_count,retrained_count,count_difference,original_inference_ms,retrained_inference_ms
+E:\ThingsI\Counting_Retrain\testing\input\marked_00001.jpeg,1,13,12,107.583,25.822
+E:\ThingsI\Counting_Retrain\testing\input\marked_00010.jpeg,19,21,2,95.27,20.95
+E:\ThingsI\Counting_Retrain\testing\input\Media.jpg,8,12,4,99.615,20.932
+E:\ThingsI\Counting_Retrain\testing\input\WhatsApp Image 2026-12-05 at 6.26.56 PM (1).jpeg,78,79,1,146.051,19.072

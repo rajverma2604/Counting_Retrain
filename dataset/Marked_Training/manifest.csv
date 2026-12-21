@@ -1,0 +1,24 @@
+image,original_image,split,group,annotations
+marked_00001.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.18 PM (1).jpeg,test,1a170765ebfc1436a68a4b0940e97e5d8574bd85c56dd87bf89cf92f815e006c,12
+marked_00002.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.18 PM.jpeg,train,5847b92c362cbe177db60677971764a068c35d1ebb838e2b3836df022f0f2d89,12
+marked_00003.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.19 PM.jpeg,train,fa3927c960b873c027d6f4d8039a0172d9079a309b322909ab2a19208f536aa1,12
+marked_00004.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.20 PM.jpeg,train,30b9b3b19807bbf3f510ab29b11ad3561172b4a320b4835db330ca68889b4ee2,27
+marked_00005.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.21 PM.jpeg,train,3da6072cb2c2295d6aba6f6cb0fc2cb84ac1169517da78096b76f5ddb5836da2,15
+marked_00006.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.22 PM (1).jpeg,train,0e91b7cf7b897685c0c6a67e8c30870ced6737fed05ef45b0e7a172b5aa0093b,3
+marked_00007.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.22 PM.jpeg,train,dacc7dea4da04073a82024cf4e64838b2db527021cf35d41875a131a6e23a8a8,15
+marked_00008.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.23 PM (1).jpeg,train,fe491dc963815ee8b7aba79f4ff21d531cf8f81af1e08abbf8c1a63dddcfc376,19
+marked_00009.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.23 PM.jpeg,train,5fe5577644a08458d7f7bbf2ee65d48b9a9b5bd2d44241d4d6362a24154e8741,3
+marked_00010.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.24 PM (1).jpeg,test,7a4ca8444f1066de66d31fbd4eec71b0107cbd98454c1bab69cebbf7273bafc5,19
+marked_00011.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.24 PM (2).jpeg,train,5e2fed0496579f0271d0793f6afbffeb56ca63f54c50ab059abfe5d0566bb6ad,18
+marked_00012.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.24 PM.jpeg,val,a89c6f934a8ea1acaddb2fdbc0b22e624ea07c93b8f76a245fdd14f631295780,19
+marked_00013.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.33 PM (1).jpeg,train,46e6c8afa0b355c06a9342047cb2820bf61cd323cb1a7f028b8dcdc8f0dc2eb5,27
+marked_00014.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.33 PM.jpeg,train,419eb16b7bd300c1381df079a9b12385d644c04df5bdbeb6be082a4c58a34cfc,11
+marked_00015.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.35 PM.jpeg,train,2db1f597ed0fd95c5f0ad44938ef4e88ab00752c51aa914fe01bfdaa9cbb2d03,15
+marked_00016.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.36 PM.jpeg,train,f0fa45975be5f16f77b1879d68eddb450d980744efe1615325ea7983db47c45c,13
+marked_00017.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.38 PM.jpeg,train,5bbb86ddd3c8fe2b10fd71410a7ad484d979646b9d067d6e18704a58338424ce,12
+marked_00018.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.39 PM.jpeg,train,dc3c48d1804d7f1e30c2bb87199f489ea12c31a96eefe83be14e97727a33fb05,18
+marked_00019.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.40 PM.jpeg,train,143066112cd2ebb20521bcc99ad471734e7fcf1aff6351d350e63eb81d520320,16
+marked_00020.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.45 PM.jpeg,train,44252e7d58a5461170e5d3a5682d93d291f40a04f2eb83d064ca8b5a7905503b,27
+marked_00021.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.47 PM (1).jpeg,val,bb17cdd3b68723a25f51e03b6dfe541419fba2a6068670f62362dcfe54ee0d7e,8
+marked_00022.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.47 PM.jpeg,train,e90f4db61d80e75e3f90b951675adc86ad81bfe130ca5cb4b68342e4bebc0126,19
+marked_00023.jpeg,E:\ThingsI\Counting_Retrain\dataset\Marked_Eggs\images\train\19-12-2026\WhatsApp Image 2026-12-19 at 4.23.48 PM.jpeg,train,263a0595bc0b7976ce57c1f2ad0c114dd260401fa5ff4d9a38699bfc7d55ae3b,29
