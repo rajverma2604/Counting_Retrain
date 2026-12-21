@@ -1,0 +1,20 @@
+image,original_count,retrained_count,count_difference,original_inference_ms,retrained_inference_ms
+testing/input/Media.jpg,7,12,5,42.028,4.775
+testing/input/WhatsApp Image 2026-12-05 at 6.26.56 PM (1).jpeg,78,78,0,40.615,5.113
+testing/input/WhatsApp Image 2026-12-19 at 4.23.17 PM.jpeg,5,22,17,41.327,5.73
+testing/input/WhatsApp Image 2026-12-19 at 4.23.18 PM (1).jpeg,0,12,12,36.261,4.243
+testing/input/WhatsApp Image 2026-12-19 at 4.23.18 PM.jpeg,0,12,12,4.302,4.157
+testing/input/WhatsApp Image 2026-12-19 at 4.23.19 PM.jpeg,2,12,10,35.145,4.228
+testing/input/WhatsApp Image 2026-12-19 at 4.23.20 PM.jpeg,4,27,23,4.272,4.241
+testing/input/WhatsApp Image 2026-12-19 at 4.23.21 PM.jpeg,3,18,15,42.057,4.362
+testing/input/marked_00001.jpeg,0,12,12,4.223,4.132
+testing/input/marked_00010.jpeg,16,19,3,4.181,4.394
+testing/input/normal_eggs/IMG20260919135517_01.jpg,27,25,-2,37.415,4.33
+testing/input/normal_eggs/IMG20260919135607_01.jpg,20,20,0,4.017,3.91
+testing/input/normal_eggs/IMG20260919135633_01.jpg,23,21,-2,4.536,3.839
+testing/input/normal_eggs/IMG20261211165938.jpg.jpeg,33,31,-2,5.573,4.889
+testing/input/normal_eggs/IMG20261211170008.jpg.jpeg,32,31,-1,5.193,4.695
+testing/input/normal_eggs/IMG20261211170028.jpg.jpeg,38,37,-1,5.099,4.564
+testing/input/normal_eggs/WhatsApp Image 2026-12-05 at 6.26.56 PM (1).jpeg,78,78,0,5.674,5.067
+testing/input/normal_eggs/WhatsApp Image 2026-12-05 at 6.26.56 PM (2).jpeg,59,57,-2,4.378,4.17
+testing/input/normal_eggs/WhatsApp Image 2026-12-05 at 6.26.56 PM.jpeg,68,70,2,4.183,3.9
