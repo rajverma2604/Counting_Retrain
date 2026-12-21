@@ -1,4 +1,5 @@
-path: "E:/ThingsI/Counting_Retrain/dataset/Marked_Training"
+path: /home/plcadmin/Count/dataset/Marked_Training
+
 train: images/train
 val: images/val
 test: images/test
