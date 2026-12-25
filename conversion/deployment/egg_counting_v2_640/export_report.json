@@ -1,0 +1,116 @@
+{
+  "source_model": "/home/plcadmin/Count/models/egg_counting_v2_640_20261221_135910_362000_best.pt",
+  "source_sha256": "59d13a109cbe957947a9690c79177922174e4f9578710c3232d1d4d513d1ccb6",
+  "standard_onnx": "/home/plcadmin/Count/conversion/onnx/export_20261225_121632_684119/egg_counting_v2.onnx",
+  "split_onnx": "/home/plcadmin/Count/conversion/onnx/export_20261225_121632_684119/egg_counting_v2_split.onnx",
+  "opset": 13,
+  "input_shape": [
+    1,
+    3,
+    640,
+    640
+  ],
+  "boxes_shape": [
+    1,
+    4,
+    8400
+  ],
+  "scores_shape": [
+    1,
+    1,
+    8400
+  ],
+  "standard_size_mib": 10.075578689575195,
+  "split_size_mib": 10.075629234313965,
+  "split_sha256": "ff9d1abf1e624a6a58b34ef4da45df6e44de000205f7912596fd88000037ee2f",
+  "random_validation_max_difference": 0.0,
+  "real_images_tested": 12,
+  "max_box_difference": 0.0263671875,
+  "max_score_difference": 1.049041748046875e-05,
+  "validation_results": [
+    {
+      "category": "normal",
+      "image": "/home/plcadmin/Count/dataset/Original/dataset2/dataset2/train/images/1001_jpeg.rf.14e85704074bd32a1473f906279391a9.jpg",
+      "box_max_difference": 0.00435638427734375,
+      "score_max_difference": 1.8477439880371094e-06,
+      "split_max_difference": 0.0
+    },
+    {
+      "category": "normal",
+      "image": "/home/plcadmin/Count/dataset/Original/dataset2/dataset2/train/images/150_jpeg.rf.9350402c805f132503287fbf6ac2e3d4.jpg",
+      "box_max_difference": 0.0040283203125,
+      "score_max_difference": 2.905726432800293e-06,
+      "split_max_difference": 0.0
+    },
+    {
+      "category": "normal",
+      "image": "/home/plcadmin/Count/dataset/Original/dataset2/dataset2/train/images/356_jpeg.rf.281861a4e5c714a53ad1d3897b913eb2.jpg",
+      "box_max_difference": 0.0263671875,
+      "score_max_difference": 7.808208465576172e-06,
+      "split_max_difference": 0.0
+    },
+    {
+      "category": "normal",
+      "image": "/home/plcadmin/Count/dataset/Original/dataset2/dataset2/train/images/595_jpeg.rf.54e5d233f74aee8b1d19f0051d3d64c3.jpg",
+      "box_max_difference": 0.00372314453125,
+      "score_max_difference": 4.678964614868164e-06,
+      "split_max_difference": 0.0
+    },
+    {
+      "category": "normal",
+      "image": "/home/plcadmin/Count/dataset/Original/dataset2/dataset2/train/images/795_jpeg.rf.d25721c84fa9065706c852bb5997a2d6.jpg",
+      "box_max_difference": 0.0052032470703125,
+      "score_max_difference": 1.049041748046875e-05,
+      "split_max_difference": 0.0
+    },
+    {
+      "category": "normal",
+      "image": "/home/plcadmin/Count/dataset/Original/dataset2/dataset2/train/images/9_jpeg.rf.fab771015cd4d0dba642f85ef91542f4.jpg",
+      "box_max_difference": 0.00457763671875,
+      "score_max_difference": 5.46872615814209e-06,
+      "split_max_difference": 0.0
+    },
+    {
+      "category": "marked",
+      "image": "/home/plcadmin/Count/dataset/Marked_Training/images/train/marked_00002.jpeg",
+      "box_max_difference": 0.007232666015625,
+      "score_max_difference": 8.195638656616211e-06,
+      "split_max_difference": 0.0
+    },
+    {
+      "category": "marked",
+      "image": "/home/plcadmin/Count/dataset/Marked_Training/images/train/marked_00005.jpeg",
+      "box_max_difference": 0.001739501953125,
+      "score_max_difference": 5.930662155151367e-06,
+      "split_max_difference": 0.0
+    },
+    {
+      "category": "marked",
+      "image": "/home/plcadmin/Count/dataset/Marked_Training/images/train/marked_00009.jpeg",
+      "box_max_difference": 0.0052947998046875,
+      "score_max_difference": 2.771615982055664e-06,
+      "split_max_difference": 0.0
+    },
+    {
+      "category": "marked",
+      "image": "/home/plcadmin/Count/dataset/Marked_Training/images/train/marked_00014.jpeg",
+      "box_max_difference": 0.001953125,
+      "score_max_difference": 3.933906555175781e-06,
+      "split_max_difference": 0.0
+    },
+    {
+      "category": "marked",
+      "image": "/home/plcadmin/Count/dataset/Marked_Training/images/train/marked_00018.jpeg",
+      "box_max_difference": 0.0048828125,
+      "score_max_difference": 3.159046173095703e-06,
+      "split_max_difference": 0.0
+    },
+    {
+      "category": "marked",
+      "image": "/home/plcadmin/Count/dataset/Marked_Training/images/train/marked_00023.jpeg",
+      "box_max_difference": 0.0024871826171875,
+      "score_max_difference": 6.288290023803711e-06,
+      "split_max_difference": 0.0
+    }
+  ]
+}
